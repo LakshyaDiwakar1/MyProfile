@@ -335,3 +335,77 @@ p{
 {
     color:white;
 }
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 16px;
+        gap: 10px;
+    }
+
+    .leftcontent h1,
+    .rightcontent {
+        padding: 0;
+        text-align: center;
+    }
+
+    .rightcontent {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .rightcontent a {
+        margin-left: 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse; /* Puts your photo above the intro text */
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 50px 20px;
+        gap: 30px;
+    }
+
+    .heromain,
+    p,
+    .aboutme p,
+    .educaboxes,
+    .projectbox {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .heromain h1 {
+        font-size: 36px;
+    }
+
+    .photo {
+        width: 200px;
+        height: 200px;
+    }
+
+    .aboutme,
+    .outerbox,
+    .outerbox2,
+    .outerbox3,
+    .contactouter {
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    .myskills {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+        margin-left: 0;
+        gap: 14px;
+    }
+
+    .skillbox {
+        width: auto;
+        height: auto;
+        padding: 18px 10px;
+    }
+}
